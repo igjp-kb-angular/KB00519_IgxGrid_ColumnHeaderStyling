@@ -1,0 +1,8 @@
+@use '@infragistics/igniteui-angular/theming' as *;
+
+::ng-deep {
+  .name-column-header .igx-grid-th__title {
+    color: red;
+    text-decoration: underline;
+  }
+}

@@ -1,0 +1,13 @@
+<div style="max-width: 800px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid [data]="data()" primaryKey="Id" [autoGenerate]="false" width="700px" height="300px" style="--ig-size: var(--ig-size-small)">
+    <igx-column field="Id" header="ID" dataType="number"></igx-column>
+    <igx-column field="Name" header="商品名" headerClasses="name-column-header"></igx-column>
+    <igx-column field="Price" header="価格" dataType="number"></igx-column>
+    <igx-column field="RegisteredDate" header="登録日" dataType="date">
+      <ng-template igxCell let-val>
+        {{ val | date: 'yyyy/MM/dd' }}
+      </ng-template>
+    </igx-column>
+    <igx-column field="IsActive" header="アクティブ" dataType="boolean"></igx-column>
+  </igx-grid>
+</div>
